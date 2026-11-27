@@ -27,9 +27,6 @@ I was just interested, and its slightly janky so to make up for that it just giv
 negative notes off to the side in parentheses. Not sure how useful this feature is, but I
 added it anyway.
 
-I get this Isn't something too crazy or groundbreaking but I just thought that I'd put 
-it out there any ways.
-
 (Here's a still frame of it.)
 <img width="1269" height="700" alt="Screenshot 2026-10-25 011059" src="https://github.com/user-attachments/assets/3d11f21e-7154-4305-bcd2-fbf7a1ebf182" />
 
